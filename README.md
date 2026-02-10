@@ -30,7 +30,7 @@
 
 ---
 
-为了测试玩法，我在本地做了不同尺度的角色配置，也一并公开（注意！注意！包含了 NSFW 角色，只作参考演示，请谨慎使用！），统一放在了抱脸（https://huggingface.co/datasets/RewrZ/RoleBotPersonas），下载下来，解压，将里面的文件放在personas文件夹下面再运行本项目，具体请自行探索。
+为了测试玩法，我在本地做了不同尺度的角色配置，也一并公开（注意！注意！包含了 NSFW 角色，只作参考演示，请谨慎使用！），统一放在了抱脸（<https://huggingface.co/datasets/RewrZ/RoleBotPersonas>），下载下来解压，将里面的文件放在personas文件夹下面再运行本项目，具体请自行探索。
 
 ![1.jpg](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/1.jpg?raw=true)
 
