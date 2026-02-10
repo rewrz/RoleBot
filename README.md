@@ -32,15 +32,15 @@
 
 为了测试玩法，我在本地做了不同尺度的角色配置，也一并公开（注意！注意！包含了 NSFW 角色，只作参考演示，请谨慎使用！），统一放在了抱脸（https://huggingface.co/datasets/RewrZ/RoleBotPersonas），下载下来，解压，将里面的文件放在personas文件夹下面再运行本项目，具体请自行探索。
 
-![1.jpg](.\temp_uploads\1.jpg)
+![1.jpg](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/1.jpg?raw=true)
 
-![2.jpg](.\temp_uploads\2.jpg)
+![2.jpg](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/2.jpg?raw=true)
 
-![3.jpg](.\temp_uploads\3.jpg)
+![3.jpg](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/3.jpg?raw=true)
 
-![预览](.\temp_uploads\1761475129783.webp)
+![预览](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/1761475129783.webp?raw=true)
 
-![预览](.\temp_uploads\1761698233938.webp)
+![预览](https://github.com/rewrz/RoleBot/blob/main/temp_uploads/1761698233938.webp?raw=true)
 
 主要功能：
 
